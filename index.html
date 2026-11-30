@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ateliê da Boneca + Guarda-Roupa Mágico</title>
+<meta name="description" content="Oferta exclusiva para quem acabou de comprar o Mundo de Papel: sua filha cria bonecas personalizadas no aplicativo e imprime na hora. Pagamento único.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FCF7FF">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<script>
+  /* =========================================================
+     CONFIGURAÇÃO — troque apenas os valores abaixo
+     ========================================================= */
+  var LINK_UPSELL_37   = "https://pay.kirvano.com/ee5d4967-2262-4fb7-954a-2c60e63d6a34"; // Botões "SIM" (R$37)
+  var LINK_DOWNSELL_19 = "https://pay.kirvano.com/1ede2dda-70a4-4b00-99eb-45698ef29b83"; // Botão do modal (R$19)
+  var LINK_RECUSAR     = "";            // "Não, obrigada. Ir para meu acesso." (vazio = só fecha a janela)
+  var WHATSAPP_NUMERO  = "[NÚMERO]";    // ex.: "(11) 99999-9999"
+  var WHATSAPP_LINK    = "";            // ex.: "https://wa.me/5511999999999" (opcional)
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+/* Mundo de Papel: one bright, single-theme paper-craft look (pink + purple on white, dashed "stitch" details) */
+:root{
+  --bg:#FFFFFF; --bg-soft:#FCF7FF; --ink:#1E293B; --muted:#475569; --muted-2:#64748B;
+  --pink:#DB2777; --pink-strong:#EC4899; --pink-soft:#FCE7F3; --pink-deep:#9D174D;
+  --purple:#9913EB; --purple-hi:#B026FF; --green:#22C55E; --alert:#DC2626; --white:#FFFFFF;
+  --display:'Fredoka One','Fredoka',system-ui,sans-serif;
+  --body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:var(--ink)}a:hover{color:var(--purple)}
+img{max-width:100%}
+.wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+.cta{display:block;text-align:center;background:linear-gradient(90deg,var(--purple-hi),var(--purple));color:var(--white);text-decoration:none;font-family:var(--display);font-size:22px;padding:20px 28px;border-radius:9999px;box-shadow:0 12px 30px -8px rgba(160,40,240,.6);position:relative;overflow:hidden;animation:aGlow 2.4s ease-in-out infinite}
+.cta:hover{color:var(--white);filter:brightness(1.06)}
+.cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:aShine 3.2s ease-in-out infinite}
+.cta:active{transform:scale(.97)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--pink-strong);outline-offset:3px}
+.link-btn{background:none;border:none;color:var(--muted-2);font-family:var(--body);font-size:14px;text-decoration:underline;cursor:pointer;min-height:44px}
+
+@keyframes aIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes aPop{from{opacity:0;transform:scale(.9) rotate(-2deg)}to{opacity:1;transform:none}}
+@keyframes aFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(.6deg)}}
+@keyframes aShine{0%,70%{left:-60%}100%{left:130%}}
+@keyframes aGlow{0%,100%{box-shadow:0 12px 30px -8px rgba(160,40,240,.6)}50%{box-shadow:0 14px 40px -4px rgba(236,72,153,.75)}}
+.a-in{animation:aIn .7s cubic-bezier(.2,.8,.2,1) both}.d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.6s}.d5{animation-delay:.75s}.d6{animation-delay:.9s}
+.a-in.cta{animation:aIn .7s cubic-bezier(.2,.8,.2,1) .75s both,aGlow 2.4s ease-in-out 1.5s infinite}
+.a-hero{animation:aPop .9s cubic-bezier(.2,.8,.2,1) .4s both,aFloat 5s ease-in-out 1.4s infinite}
+@supports (animation-timeline: view()){.a-rev{animation:aIn linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+.a-lift{transition:transform .25s ease,box-shadow .25s ease}.a-lift:hover{transform:translateY(-6px);box-shadow:0 18px 36px -14px rgba(153,19,235,.4)}
+.a-lift:active{transform:scale(.98)}
+
+h2.sec::after{content:"";display:block;width:64px;margin:14px auto 0;border-top:3px dashed #F9A8D4;border-radius:2px}
+.stitch{outline:2px dashed rgba(236,72,153,.22);outline-offset:-10px}
+.stitch-offer{outline:2px dashed rgba(236,72,153,.35);outline-offset:-12px}
+.bg-dots{background-color:var(--bg-soft);background-image:radial-gradient(rgba(216,180,254,.35) 1.5px,transparent 1.6px);background-size:22px 22px}
+.check{flex:none}
+
+/* banner + hero */
+.banner{background:var(--alert);color:var(--white);text-align:center;padding-block:12px;font-weight:700;font-size:15px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.hero{background:linear-gradient(var(--bg-soft),var(--bg));padding-block:48px 56px}
+.hero-in{max-width:920px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.pill{background:var(--pink-soft);color:var(--pink-deep);font-weight:700;font-size:14px;padding:8px 18px;border-radius:9999px}
+.hero h1{margin:0;line-height:1.08}
+.hero h1 .l1{display:block;color:var(--pink);font-size:clamp(38px,6vw,60px)}
+.hero h1 .l2{display:block;color:var(--ink);font-size:clamp(24px,3.6vw,36px);margin-top:8px}
+.hero-img{width:440px;max-width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 25px 50px -12px rgba(153,19,235,.35)}
+.lead{margin:0;font-size:18px;line-height:1.6;color:var(--muted);max-width:36em}
+.lead strong{color:var(--ink)}
+.hero .cta{width:100%;max-width:440px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:14px;font-weight:500;color:var(--muted)}
+.trust span{display:flex;align-items:center;gap:6px}
+
+/* sections */
+.sect{padding-block:64px}
+.inner{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+.sec{margin:0;text-align:center;color:var(--pink);font-size:clamp(28px,4vw,36px)}
+.sec-head{text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.sec-head p{margin:0;font-size:17px;line-height:1.6;color:var(--muted);max-width:36em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.fact{background:var(--white);border-radius:28px;padding:28px 24px;box-shadow:0 10px 30px -12px rgba(153,19,235,.25);display:flex;flex-direction:column;gap:10px}
+.fact-ic{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#F9A8D4,#D8B4FE);display:flex;align-items:center;justify-content:center}
+.fact h3,.step h3{margin:0;font-size:19px;color:var(--ink)}
+.fact p,.step p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.step{border-radius:28px;overflow:hidden;background:var(--white);box-shadow:0 10px 30px -12px rgba(30,41,59,.2);display:flex;flex-direction:column}
+.step-img{aspect-ratio:4/3;max-width:100%;background:linear-gradient(#FDF2F8,#F3E8FF)}
+.step-img img{width:100%;height:100%;object-fit:cover;display:block}
+.step-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}
+.step-head{display:flex;align-items:center;gap:12px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;background:linear-gradient(90deg,var(--purple-hi),var(--purple));color:var(--white);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:20px}
+
+/* offer */
+.offer-sect{padding-block:72px}
+.offer{max-width:480px;margin:0 auto;background:var(--white);border:4px solid var(--pink-strong);border-radius:28px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);padding:40px 28px 32px;position:relative;display:flex;flex-direction:column;gap:14px;text-align:center}
+.badge{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--pink);color:var(--white);font-weight:800;font-size:13px;padding:7px 18px;border-radius:9999px;white-space:nowrap}
+.offer h2{margin:0;font-size:26px;line-height:1.15}
+.offer .sub{font-size:15px;color:var(--muted)}
+.benefits{display:flex;flex-direction:column;gap:10px;text-align:left;padding-block:6px;margin:0;list-style:none;padding-left:0}
+.benefits li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45}
+.benefits svg{margin-top:2px}
+.price{font-family:var(--display);font-size:64px;line-height:1;color:var(--pink)}
+.price-note{font-size:14px;color:var(--muted)}
+
+/* guarantee + faq */
+.narrow{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+.guar{background:var(--white);border-radius:28px;padding:26px;display:flex;gap:20px;align-items:center;box-shadow:0 10px 30px -12px rgba(30,41,59,.15)}
+.guar > div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.guar h3{margin:0;font-size:20px}
+.guar p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
+.faq{display:flex;flex-direction:column;gap:12px}
+details{background:var(--white);border-radius:20px;padding:18px 22px;box-shadow:0 6px 20px -12px rgba(30,41,59,.2)}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;font-size:16px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;background:var(--pink-soft);color:var(--pink);font-family:var(--display);font-size:20px;line-height:28px;text-align:center;transition:transform .25s ease}
+details[open] summary::after{transform:rotate(45deg)}
+details[open]{box-shadow:0 10px 28px -12px rgba(153,19,235,.3)}
+details p{margin:10px 0 0;font-size:15px;line-height:1.6;color:var(--muted)}
+
+.close-sect{padding-block:64px 80px}
+.close-in{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px;text-align:center}
+.close-in h2{margin:0;color:var(--ink);font-size:clamp(26px,4vw,34px)}
+
+/* mobile sticky bar */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding-top:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));background:rgba(255,255,255,.96);box-shadow:0 -8px 24px rgba(30,41,59,.15);display:none;transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sbar.on{transform:none}
+.sbar-in{max-width:480px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sbar-price{flex:none;font-family:var(--display);font-size:26px;color:var(--pink)}
+.sbar .cta{flex:1;font-size:17px;padding:14px 16px}
+
+/* downsell */
+.modal{position:fixed;inset:0;background:rgba(30,41,59,.6);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50}
+.modal-box{background:var(--white);border:4px solid var(--pink-strong);border-radius:28px;max-width:420px;width:100%;padding:36px 28px;display:flex;flex-direction:column;gap:14px;text-align:center;animation:aPop .35s cubic-bezier(.2,.8,.2,1) both}
+.modal-box h2{margin:0;color:var(--pink);font-size:28px;line-height:1.1}
+.modal-box p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
+.modal-box p strong{color:var(--ink)}
+.modal-box .cta{font-size:20px}
+.decline{font-size:14px;padding:10px;color:var(--muted-2)}
+.back{background:none;border:none;color:var(--muted);font-family:var(--body);font-size:13px;cursor:pointer;min-height:44px}
+
+@media (max-width:700px){
+  .sbar{display:block}
+  .hero-img{width:88%}
+  .guar{flex-direction:column;text-align:center}
+  @keyframes aFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tick" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5" fill="#22C55E"/><path d="M6.5 12.5l3.5 3.5L17.5 8.5" stroke="#FFFFFF" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/><circle cx="12" cy="18" r="1.2" fill="#FFFFFF"/></symbol>
+</svg>
+
+<div class="banner wrap">
+  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFFFFF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#DC2626" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span>PEDIDO CONFIRMADO! Não feche esta página, falta só um passo.</span>
+</div>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-in">
+    <div class="pill a-in d1">Oferta exclusiva para quem acabou de comprar</div>
+    <h1><span class="l1 a-in d2">ESPERE! NOVO APLICATIVO</span><span class="l2 a-in d3">SUA FILHA CRIA BONECAS IGUAIZINHAS A ELA E IMPRIME NA HORA</span></h1>
+    <img class="hero-img a-hero" src="images/upsell-hero.jpg" width="1000" height="1250" alt="Celular com o aplicativo Ateliê da Boneca mostrando uma boneca de papel sendo criada, cercado por vestido, tiara, sapatinhos e tesoura de papel">
+    <p class="lead a-in d4">O <strong>Ateliê da Boneca</strong> é um aplicativo para celular, tablet e computador. Sua filha escolhe pele, cabelo, olhos e roupas, e a boneca sai da impressora pronta para recortar e brincar.</p>
+    <a href="#oferta" class="cta a-in">SIM, QUERO O APLICATIVO!</a>
+    <div class="trust a-in d6">
+      <span><svg class="check" width="16" height="16" aria-hidden="true"><use href="#tick"/></svg>Pagamento único</span>
+      <span><svg class="check" width="16" height="16" aria-hidden="true"><use href="#tick"/></svg>Acesso vitalício</span>
+      <span><svg class="check" width="16" height="16" aria-hidden="true"><use href="#tick"/></svg>Funciona no celular</span>
+    </div>
+  </div>
+</section>
+
+<section class="sect bg-dots wrap">
+  <div class="inner">
+    <div class="sec-head">
+      <h2 class="sec a-rev">É UM APLICATIVO DE VERDADE!</h2>
+      <p>Não é PDF nem arquivo para baixar. Fica no celular com ícone próprio, pronto para sua filha criar uma boneca nova quando quiser.</p>
+    </div>
+    <div class="facts">
+      <div class="fact stitch a-rev a-lift"><div class="fact-ic"><svg width="26" height="26" aria-hidden="true"><use href="#phone"/></svg></div><h3>Ícone na tela inicial</h3><p>Fica no celular como qualquer app. Um toque e ela já está criando.</p></div>
+      <div class="fact stitch a-rev a-lift"><div class="fact-ic"><svg width="26" height="26" aria-hidden="true"><use href="#phone"/></svg></div><h3>Sem Play Store</h3><p>Você instala direto pelo link que chega no seu e-mail, em segundos.</p></div>
+      <div class="fact stitch a-rev a-lift"><div class="fact-ic"><svg width="26" height="26" aria-hidden="true"><use href="#phone"/></svg></div><h3>Celular, tablet e PC</h3><p>Use em todos os aparelhos com o mesmo e-mail. As bonecas ficam salvas.</p></div>
+      <div class="fact stitch a-rev a-lift"><div class="fact-ic"><svg width="26" height="26" aria-hidden="true"><use href="#phone"/></svg></div><h3>Entrada sem senha</h3><p>Entre com o e-mail da compra e receba um link de acesso.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect wrap">
+  <div class="inner">
+    <h2 class="sec a-rev">COMO FUNCIONA</h2>
+    <div class="steps">
+      <div class="step a-rev a-lift">
+        <div class="step-img"><img src="images/upsell-passo-1.jpg" width="900" height="675" loading="lazy" alt="Mão de criança tocando a tela do celular para escolher o penteado da boneca no aplicativo"></div>
+        <div class="step-body"><div class="step-head"><span class="num">1</span><h3>Ela monta a boneca</h3></div><p>Escolhe tom de pele, cabelo, olhos, expressão e dá um nome.</p></div>
+      </div>
+      <div class="step a-rev a-lift">
+        <div class="step-img"><img src="images/upsell-passo-2.jpg" width="900" height="675" loading="lazy" alt="Tela do Guarda-Roupa Mágico com a boneca vestida de fada e uma arara de roupinhas de papel"></div>
+        <div class="step-body"><div class="step-head"><span class="num">2</span><h3>Veste no guarda-roupa</h3></div><p>Testa vestidos, fantasias e acessórios na tela antes de imprimir.</p></div>
+      </div>
+      <div class="step a-rev a-lift">
+        <div class="step-img"><img src="images/upsell-passo-3.jpg" width="900" height="675" loading="lazy" alt="Impressora soltando a folha com a boneca e as roupinhas, e mãos de criança recortando com uma tesoura infantil"></div>
+        <div class="step-body"><div class="step-head"><span class="num">3</span><h3>Imprime e brinca</h3></div><p>Só o que escolheu, em papel A4 comum. Economiza papel e tinta.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="oferta" class="offer-sect wrap">
+  <div class="offer stitch-offer a-rev">
+    <div class="badge">SÓ NESTA PÁGINA</div>
+    <h2>APLICATIVO ATELIÊ DA BONECA</h2>
+    <div class="sub">com o Guarda-Roupa Mágico</div>
+    <ul class="benefits">
+      <li><svg class="check" width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span>Bonecas personalizadas ilimitadas</span></li>
+      <li><svg class="check" width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span>Guarda-Roupa Mágico para vestir na tela</span></li>
+      <li><svg class="check" width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span>Roupas com abinhas de dobrar, prontas para imprimir</span></li>
+      <li><svg class="check" width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span>Funciona no celular, tablet e computador</span></li>
+      <li><svg class="check" width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span>Imprima quantas vezes quiser</span></li>
+      <li><svg class="check" width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span>Atualizações futuras inclusas</span></li>
+    </ul>
+    <div class="price">R$37</div>
+    <div class="price-note">Pagamento único. Sem mensalidade.</div>
+    <a href="https://pay.kirvano.com/ee5d4967-2262-4fb7-954a-2c60e63d6a34" data-link="LINK_UPSELL_37" class="cta">ADICIONAR AO MEU PEDIDO</a>
+    <button type="button" class="link-btn js-downsell">Não, obrigada. Quero ficar só com as bonecas.</button>
+  </div>
+</section>
+
+<section class="sect bg-dots wrap">
+  <div class="narrow">
+    <div class="guar a-rev a-lift">
+      <svg width="72" height="72" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#22C55E"/><path d="M8 12l2.8 2.8L16.5 9" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h3>GARANTIA DE 7 DIAS</h3><p>Se não gostar do aplicativo, devolvemos 100% do valor. É só mandar uma mensagem no WhatsApp <a data-whats><span data-whats-num>[NÚMERO]</span></a>.</p></div>
+    </div>
+    <h2 class="sec a-rev">PERGUNTAS FREQUENTES</h2>
+    <div class="faq">
+      <details class="a-rev"><summary>É um aplicativo mesmo ou um PDF?</summary><p>É um aplicativo. Sua filha cria e veste as bonecas na tela e imprime só o que escolheu.</p></details>
+      <details class="a-rev"><summary>Preciso baixar na Play Store ou na App Store?</summary><p>Não. Abra o link que chega no seu e-mail e toque em "Adicionar à tela inicial". O ícone aparece no celular na hora.</p></details>
+      <details class="a-rev"><summary>Preciso pagar todo mês?</summary><p>Não. O pagamento é único e o acesso é para sempre.</p></details>
+      <details class="a-rev"><summary>Preciso de impressora especial?</summary><p>Não. Qualquer impressora comum com papel A4 serve.</p></details>
+      <details class="a-rev"><summary>Como recebo o acesso?</summary><p>Por e-mail, logo depois da confirmação do pagamento.</p></details>
+      <details class="a-rev"><summary>Minha filha vai ficar mais tempo na tela?</summary><p>Não. Criar a boneca leva poucos minutos, e a brincadeira acontece no papel.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close-sect wrap">
+  <div class="close-in">
+    <h2 class="a-rev">COMPLETE SEU PEDIDO COM O APLICATIVO</h2>
+    <a href="https://pay.kirvano.com/ee5d4967-2262-4fb7-954a-2c60e63d6a34" data-link="LINK_UPSELL_37" class="cta">SIM, QUERO O APLICATIVO POR R$37</a>
+    <button type="button" class="link-btn js-downsell">Não, obrigada. Quero ficar só com as bonecas.</button>
+  </div>
+</section>
+</main>
+
+<div class="sbar" id="sbar" aria-hidden="true">
+  <div class="sbar-in">
+    <span class="sbar-price">R$37</span>
+    <a href="https://pay.kirvano.com/ee5d4967-2262-4fb7-954a-2c60e63d6a34" data-link="LINK_UPSELL_37" class="cta" tabindex="-1">QUERO O APLICATIVO</a>
+  </div>
+</div>
+
+<div class="modal" id="downsell" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="ds-title">
+    <h2 id="ds-title">TUDO BEM! E SÓ O CRIADOR DE BONECAS?</h2>
+    <p>Leve o aplicativo Ateliê da Boneca, sem o Guarda-Roupa Mágico, por apenas <strong>R$19</strong>. Pagamento único.</p>
+    <a href="https://pay.kirvano.com/1ede2dda-70a4-4b00-99eb-45698ef29b83" data-link="LINK_DOWNSELL_19" class="cta">QUERO POR R$19</a>
+    <a href="#" class="decline" id="decline" data-link="LINK_RECUSAR">Não, obrigada. Ir para meu acesso.</a>
+    <button type="button" class="back" id="ds-close">Voltar para a oferta completa</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* Links de compra */
+  var links = { LINK_UPSELL_37: LINK_UPSELL_37, LINK_DOWNSELL_19: LINK_DOWNSELL_19, LINK_RECUSAR: LINK_RECUSAR };
+  var qs = window.location.search; // repassa UTMs/IDs do checkout
+  function comParametros(url){ return (!qs || !url) ? url : url + (url.indexOf('?') > -1 ? '&' : '?') + qs.slice(1); }
+  document.querySelectorAll('[data-link]').forEach(function(el){
+    var url = links[el.getAttribute('data-link')];
+    if(url) el.setAttribute('href', comParametros(url));
+  });
+
+  /* WhatsApp */
+  document.querySelectorAll('[data-whats-num]').forEach(function(el){ el.textContent = WHATSAPP_NUMERO; });
+  document.querySelectorAll('[data-whats]').forEach(function(el){
+    if(WHATSAPP_LINK){ el.href = WHATSAPP_LINK; el.target = '_blank'; el.rel = 'noopener'; } else { el.removeAttribute('href'); }
+  });
+
+  var bar = document.getElementById('sbar');
+  var barLink = bar.querySelector('a');
+  var offer = document.getElementById('oferta');
+  var modal = document.getElementById('downsell');
+  var lastFocus = null;
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop || 0;
+    var r = offer.getBoundingClientRect();
+    var nearOffer = r.top < window.innerHeight && r.bottom > 0;
+    var on = y > 520 && !nearOffer && modal.hidden;
+    bar.classList.toggle('on', on);
+    bar.setAttribute('aria-hidden', on ? 'false' : 'true');
+    barLink.tabIndex = on ? 0 : -1;
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  function open(e){
+    lastFocus = e.currentTarget;
+    modal.hidden = false;
+    onScroll();
+    modal.querySelector('.cta').focus();
+  }
+  function close(){
+    modal.hidden = true;
+    onScroll();
+    if (lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('.js-downsell').forEach(function(b){ b.addEventListener('click', open); });
+  document.getElementById('ds-close').addEventListener('click', close);
+  // Sem LINK_RECUSAR configurado, "Ir para meu acesso" só fecha a janela.
+  document.getElementById('decline').addEventListener('click', function(e){ if(!LINK_RECUSAR){ e.preventDefault(); close(); } });
+  modal.addEventListener('click', function(e){ if (e.target === modal) close(); });
+  modal.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+})();
+</script>
+</body>
+</html>
